@@ -1,6 +1,7 @@
 /.idea/
 /vendor/
 /*.json
+!/test_split_anytls.json
 /*.srs
 /*.db
 /site/
@@ -21,3 +22,5 @@
 CLAUDE.md
 AGENTS.md
 /.claude/
+
+heiyao-core.exe
